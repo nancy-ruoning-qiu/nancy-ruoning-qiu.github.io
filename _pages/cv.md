@@ -4,8 +4,8 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 6
-cv_pdf: CV_Qiu_Oct_2026.pdf # you can also use external links here
-description: My academic CV (updated on Oct 2026).
+cv_pdf: CV_Qiu_Nov_2026.pdf # you can also use external links here
+description: My academic CV (updated on Nov 2026).
 # toc:
 #   sidebar: left
 ---
