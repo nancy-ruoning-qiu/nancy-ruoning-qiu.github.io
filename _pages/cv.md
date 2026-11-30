@@ -11,7 +11,7 @@ description: My academic CV (updated on Nov 2026).
 ---
 
 <h1 style="text-align: center; font-weight: 500; font-size: 1rem; margin-bottom: 0.2em;">
-  My academic CV (updated on Oct 2026)
+  My academic CV (updated on Nov 2026)
 </h1>
 
 <p style="text-align: center; font-size: 1.05em;">
